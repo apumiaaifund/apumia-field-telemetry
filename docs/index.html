@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>APUMIA Field &amp; Orbital Telemetry Verifier — #![no_std] &amp; Zero-Float</title>
+<style>
+  body{font-family:system-ui,sans-serif;background:#040711;color:#e2e8f0;max-width:820px;margin:40px auto;padding:0 20px}
+  .card{background:#0b1222;border:1px solid #1e293b;border-radius:12px;padding:24px;margin-bottom:18px}
+  button{background:#38bdf8;color:#041e2e;border:none;padding:11px 18px;border-radius:8px;font-weight:800;cursor:pointer;margin-right:8px}
+  a.grant{display:inline-block;background:#10b981;color:#042f1e;padding:11px 18px;border-radius:8px;text-decoration:none;font-weight:800}
+  pre{background:#060913;padding:14px;border-radius:8px;overflow-x:auto;color:#34d399}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div style="color:#38bdf8;font-size:12px;font-weight:700">APUMIA SPACE • #![no_std] RUST &amp; ZERO-FLOAT TELEMETRY CORE</div>
+    <h1>Orbital &amp; Field Operations Integrity Verifier</h1>
+    <p style="color:#94a3b8">Replaces paper job-site checklists and verifies deep-space comet mining telemetry using deterministic Zero-Float math.</p>
+    <button onclick="sim(true)">▶ Verify Valid Telemetry Batch</button>
+    <button onclick="sim(false)">▶ Simulate Bit-Flip Corruption</button>
+    <a class="grant" href="https://github.io">Get Free SMB Grant / Fund Space ↗</a>
+  </div>
+  <pre id="out" style="display:none"></pre>
+<script>
+function sim(ok){
+  const el=document.getElementById('out'); el.style.display='block';
+  el.textContent=JSON.stringify(ok
+    ? {status:"PASS",core:"#![no_std] Rust + Zero-Float Decimal",frames_verified:500,total_mass_kg:"625000.000",notary:"ainotary-edge.apumia-notary.workers.dev"}
+    : {status:"BLOCK",reason:"Telemetry checksum mismatch (cosmic ray / offline drift detected)",action:"REJECT_FRAME"},null,2);
+}
+</script>
+</body></html>

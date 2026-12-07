@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/apumia-field-telemetry)](https://m8ven.ai/mcp/apumiaaifund/apumia-field-telemetry?s=readme)
+
 # APUMIA Field & Orbital Telemetry Verifier (`#![no_std]` & Zero-Float)
 
 [![Live Interactive Stand](https://shields.io)](https://github.io)
